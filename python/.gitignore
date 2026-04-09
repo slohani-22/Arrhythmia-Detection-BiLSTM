@@ -1,0 +1,5 @@
+data/afdb/
+data/cache/
+results/*.pt
+__pycache__/
+*.pyc
